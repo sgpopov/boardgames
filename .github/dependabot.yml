@@ -1,0 +1,11 @@
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    # Security updates only: assignees apply to security PRs, but a schedule is
+    # required by the schema and would otherwise also open version-update PRs.
+    open-pull-requests-limit: 0
+    assignees:
+      - "sgpopov"
