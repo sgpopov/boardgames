@@ -9,10 +9,10 @@ export default defineConfig({
   },
   resolve: {
     alias: {
-      "@": path.resolve(__dirname, "src"),
-      "@games": path.resolve(__dirname, "src/games"),
-      "@core": path.resolve(__dirname, "src/core"),
-      "@app": path.resolve(__dirname, "src/app"),
+      "@": path.resolve(import.meta.dirname, "src"),
+      "@games": path.resolve(import.meta.dirname, "src/games"),
+      "@core": path.resolve(import.meta.dirname, "src/core"),
+      "@app": path.resolve(import.meta.dirname, "src/app"),
     },
   },
 });
