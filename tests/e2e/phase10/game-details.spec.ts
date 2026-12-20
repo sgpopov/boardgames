@@ -30,7 +30,7 @@ test.describe("Phase 10 Game Details", () => {
   });
 
   test("cancels game deletion when dismissed", async ({ page }) => {
-    await page.getByRole("button", { name: "Delete" }).click();
+    await page.getByRole("button", { name: "Delete game" }).click();
     await expect(
       page.getByRole("heading", { name: "Are you absolutely sure?" }),
     ).toBeVisible();
@@ -45,7 +45,7 @@ test.describe("Phase 10 Game Details", () => {
   });
 
   test("deletes game and navigates back to games list", async ({ page }) => {
-    await page.getByRole("button", { name: "Delete" }).click();
+    await page.getByRole("button", { name: "Delete game" }).click();
     await expect(
       page.getByRole("heading", { name: "Are you absolutely sure?" }),
     ).toBeVisible();

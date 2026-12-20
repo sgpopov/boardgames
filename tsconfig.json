@@ -22,19 +22,18 @@
         "name": "next"
       }
     ],
-    "baseUrl": ".",
     "paths": {
       "@/*": [
-        "src/*"
+        "./src/*"
       ],
       "@games/*": [
-        "src/games/*"
+        "./src/games/*"
       ],
       "@core/*": [
-        "src/core/*"
+        "./src/core/*"
       ],
       "@app/*": [
-        "src/app/*"
+        "./src/app/*"
       ]
     }
   },
