@@ -155,7 +155,7 @@ export function GameDetails(props: GameDetailsProps) {
       <div className="flex justify-center">
         <AlertDialog>
           <AlertDialogTrigger asChild>
-            <Button variant="destructive" aria-label="Delete">
+            <Button variant="destructive">
               <CircleAlertIcon /> Delete game
             </Button>
           </AlertDialogTrigger>

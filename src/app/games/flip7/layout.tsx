@@ -35,7 +35,6 @@ export default function Flip7Layout({
             <Button
               variant="secondary"
               size="sm"
-              aria-label="Frequently Asked Questions"
             >
               <CircleHelp />
               FAQ
